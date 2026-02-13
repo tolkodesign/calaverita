@@ -33,4 +33,5 @@ coverage
 *.tsbuildinfo
 
 public/calaverita*
+public
 *-copy.*
